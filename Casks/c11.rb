@@ -2,8 +2,8 @@ cask "c11" do
   # Apple silicon gets each release; Intel Macs stay on 1.7.0, the
   # last universal build (C11-541).
   on_arm do
-    version "2.0.2"
-    sha256 "83f640718e0b0c5baab0af55fc3e96372e180bbd6b29b1821d98b9ef93809ac8"
+    version "2.0.3"
+    sha256 "19c26941245094f377a65856b4ef9c579375c7f752d6266b93bd2455a0e02fa0"
   end
   on_intel do
     version "1.7.0"
